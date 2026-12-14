@@ -1,0 +1,47 @@
+{
+  "name": "git-retrospectiva",
+  "version": "1.0.0",
+  "description": "Sua retrospectiva do ano em commits: um pôster HTML de página única (sem JavaScript) com calendário, relógio, line-up de linguagens, hits do ano e conquistas — direto do git log. Zero dependências.",
+  "type": "module",
+  "bin": {
+    "git-retrospectiva": "./bin/git-retrospectiva.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"test/**/*.test.js\"",
+    "exemplo": "node bin/git-retrospectiva.js ../hono --ano 2026 --titulo honojs/hono -o exemplo/index.html"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "git",
+    "git-log",
+    "wrapped",
+    "retrospectiva",
+    "year-in-review",
+    "estatisticas",
+    "cli",
+    "zero-dependencies",
+    "svg",
+    "dataviz"
+  ],
+  "author": "Davi Pupp",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Davidpupp/git-retrospectiva.git"
+  },
+  "homepage": "https://davidpupp.github.io/git-retrospectiva/",
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.0.2"
+  }
+}
